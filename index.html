@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Connect Four HTML Skeleton</title>
+    <link href="styles.css" rel="stylesheet" type="text/css" />
+    <style>
+      .hidden {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+   <div class="container">
+    <h1>Connect 4</h1>
+     <div class="intro-screen">
+
+      <div>
+       <label for="player-1">Player 1:  </label>
+       <input type="text" id="player-1" name="player-1" required/>
+       </div>
+
+       <p>VS</p>
+
+       <div>
+       <label for="player-2">Player 2:  </label>
+       <input type="text" id="player-2" name="player-2" required/>
+       </div>
+
+       <div>
+        <button class="start" type="submit">Start Game</button>
+       </div>
+     </div>
+     <div class="board"></div>
+
+     <div class="winnerScreen hidden">
+      <div class="winner"></div>
+      <button class="play-again">Play Again</button>
+     </div>
+    
+   </div>
+    <script src="script.js"></script>
+  </body>
+</html>

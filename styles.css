@@ -1,0 +1,87 @@
+.board {
+  display: grid;
+  height: 500px;
+  width: 500px;
+  grid-template-columns: repeat(7, 1fr);
+  grid-template-rows: repeat(6, 1fr);
+  border: 1px solid black;
+  gap: 2px;
+  padding: 2px;
+  background-color: blue;
+}
+
+.cell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 2rem;
+  border: 1px solid grey;
+  background: lightyellow;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.winnerScreen {
+  
+  background-color: darkblue;
+  color: lightsalmon;
+
+}
+
+.winner {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 50px;
+}
+
+.play-again {
+  background: lightsalmon;
+  border: 2px solid lightsalmon;
+  padding: 10px 20px;
+  border-radius: 20px;
+  color: darkblue;
+  font-size: 1rem;
+}
+
+.winnerScreen {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+
+}
+
+.intro-screen {
+  background-color: purple;
+  color: yellow;
+  font-family: Arial;
+  display: flex;
+  justify-content: space-between;
+  padding: 2rem;
+}
+
+.intro-screen p, input {
+  font-family: Courier;
+}
+
+input {
+  background: linear-gradient(to right, rgb(248, 126, 248) , rgb(146, 54, 146));
+  border: 3px solid yellow;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 1rem;
+  color: yellow;
+}
+
+.start {
+  background-color: yellow;
+  color: purple;
+  padding: 5px 10px;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+h1 {
+  color: purple;
+  font-family: Courier;
+  text-align: center;
+}
